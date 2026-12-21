@@ -1,4 +1,96 @@
 {
-  "date": "2026-12-18",
-  "papers": []
+  "date": "2026-12-21",
+  "papers": [
+    {
+      "ring": "trusted network",
+      "title": "Hexokinase II activity defines the glycolytic threshold for distinct mitophagy pathways",
+      "meta": "PPR \u00b7 2026-12-17",
+      "match": 100,
+      "summary": "This paper investigates how hexokinase II, a key glycolytic enzyme, determines whether cells use one mitophagy pathway versus another based on glucose metabolism levels. The research establishes a threshold concept where glycolytic activity acts as a switch controlling which mitochondrial quality control mechanism gets activated. This connects fundamental energy metabolism to mitochondrial clearance decisions in cells.",
+      "why": "Understanding how <b>metabolic state governs mitophagy pathway selection</b> is directly relevant to interpreting spatial metabolomics data in neurons, where energy demands vary by cell type and could explain differential mitophagy patterns in interneurons.",
+      "figure": "Figure showing the dose-response relationship between hexokinase II activity/glycolytic flux and the switch between distinct mitophagy pathways.",
+      "figureCaption": "Fetched automatically \u2014 no image preview in v1.",
+      "verdict": "inspect figures",
+      "verdictClass": "v-inspect",
+      "link": "https://doi.org/10.64898/2026.12.17.774765"
+    },
+    {
+      "ring": "trusted network",
+      "title": "Pyruvate kinase is required for initiation of BNIP3/NIX-mediated mitophagy",
+      "meta": "PPR \u00b7 2026-12-15",
+      "match": 100,
+      "summary": "This paper investigates how pyruvate kinase, an enzyme typically known for its role in glycolysis, also plays a surprising role in starting mitophagy, the process of clearing damaged mitochondria. Specifically, it shows that pyruvate kinase is needed to initiate mitophagy that depends on the receptor proteins BNIP3 and NIX. This links cellular metabolism directly to the molecular machinery that decides when mitochondria get tagged for degradation.",
+      "why": "Understanding how metabolic enzymes like pyruvate kinase regulate <b>BNIP3/NIX-mediated mitophagy</b> could reveal new molecular pathways relevant to neuronal mitochondrial quality control, which is central to the mitophagy focus of this PhD project.",
+      "figure": "Figure showing pyruvate kinase's interaction with BNIP3/NIX and its effect on mitophagy initiation (likely a mechanistic pathway figure).",
+      "figureCaption": "Fetched automatically \u2014 no image preview in v1.",
+      "verdict": "inspect figures",
+      "verdictClass": "v-inspect",
+      "link": "https://doi.org/10.64898/2026.12.14.773854"
+    },
+    {
+      "ring": "auto",
+      "title": "Glucose flux through hexokinase 2 licenses HIF1a-induced BNIP3/NIX mitophagy",
+      "meta": "PPR \u00b7 2026-12-17",
+      "match": 72,
+      "summary": "This paper investigates how glucose metabolism, specifically through the enzyme hexokinase 2, regulates mitophagy (the selective clearance of damaged mitochondria). The researchers found that glucose flux through hexokinase 2 is necessary to enable HIF1a-induced activation of BNIP3/NIX, two key proteins that mark mitochondria for autophagic degradation. This establishes a direct metabolic checkpoint linking cellular glucose handling to the mitophagy pathway under hypoxic or stress conditions.",
+      "why": "Understanding how <b>metabolic signals control BNIP3/NIX-mediated mitophagy</b> provides mechanistic insight directly relevant to studying mitophagy regulation in neurons, which could be investigated alongside spatial metabolomics to map glucose flux and mitochondrial turnover in brain tissue.",
+      "figure": "Figure showing HK2-dependent glucose flux effects on HIF1a stabilization and BNIP3/NIX-mediated mitophagy flux assays",
+      "figureCaption": "Fetched automatically \u2014 no image preview in v1.",
+      "verdict": "inspect figures",
+      "verdictClass": "v-inspect",
+      "link": "https://doi.org/10.64898/2026.12.17.774813"
+    },
+    {
+      "ring": "auto",
+      "title": "Hif-1\u03b1 Mediates H3K9 Lactylation-Regulated Mitophagy and Acts as a Therapeutic Target in Cerebral Ischemia/Reperfusion Injury",
+      "meta": "PMC \u00b7 2026-12-18",
+      "match": 72,
+      "summary": "This study investigates how a histone modification called H3K9 lactylation regulates mitophagy (the selective clearance of damaged mitochondria) in neurons following cerebral ischemia/reperfusion injury, a condition where blood flow is restored after a stroke. The researchers identify Hif-1\u03b1 as a key mediator linking this lactylation mark to mitophagy activation, suggesting that lactate-driven epigenetic changes help control how neurons dispose of damaged mitochondria during injury. The findings propose Hif-1\u03b1 as a potential therapeutic target to modulate mitophagy and improve outcomes after stroke-related brain injury.",
+      "why": "This paper connects epigenetic regulation of <b>mitophagy</b> to neuronal survival after ischemic injury, directly relevant to the project's focus on mitophagy mechanisms in brain neurons.",
+      "figure": "Figure showing H3K9 lactylation levels and mitophagy markers (e.g., LC3, PINK1/Parkin) in neurons before/after Hif-1\u03b1 manipulation under ischemia/reperfusion conditions.",
+      "figureCaption": "Fetched automatically \u2014 no image preview in v1.",
+      "verdict": "inspect figures",
+      "verdictClass": "v-inspect",
+      "link": "https://europepmc.org"
+    },
+    {
+      "ring": "auto",
+      "title": "Targeting the Mitophagy, Ferroptosis, NLRP3 Inflammasome Axis-Insights into Molecular Interaction and Therapeutic Potential.",
+      "meta": "MED \u00b7 2026-12-17",
+      "match": 45,
+      "summary": "This paper reviews how mitophagy, ferroptosis, and the NLRP3 inflammasome interact at a molecular level in disease contexts. It explores how dysfunctional mitochondrial clearance can trigger iron-dependent cell death (ferroptosis) and inflammatory signaling through NLRP3 activation. The review likely discusses therapeutic strategies that target this axis to reduce cell death and inflammation in various pathologies.",
+      "why": "Understanding the crosstalk between <b>mitophagy and ferroptosis-driven inflammation</b> could inform how neuronal and interneuron mitochondrial quality control impacts inflammatory and degenerative processes relevant to your brain studies.",
+      "figure": "A schematic diagram illustrating the molecular crosstalk between mitophagy, ferroptosis, and NLRP3 inflammasome activation pathways.",
+      "figureCaption": "Fetched automatically \u2014 no image preview in v1.",
+      "verdict": "inspect figures",
+      "verdictClass": "v-inspect",
+      "link": "https://doi.org/10.1080/08820139.2026.2742252"
+    },
+    {
+      "ring": "auto",
+      "title": "Mitophagy in inflammatory regulation: implications for metabolic-epigenetic reprogramming and natural medicine-based precision therapy.",
+      "meta": "MED \u00b7 2026-12-15",
+      "match": 45,
+      "summary": "This paper reviews how mitophagy, the selective clearance of damaged mitochondria, influences inflammatory signaling pathways in cells. It discusses how mitophagy connects to broader metabolic and epigenetic changes that shape immune and inflammatory responses. The paper also explores how natural medicine compounds might be used to target mitophagy for precision therapeutic strategies.",
+      "why": "Although focused on general inflammation rather than neurons, this paper could offer mechanistic insights into <b>mitophagy regulation</b> that may translate to understanding neuronal and glial responses relevant to the broader project.",
+      "figure": "\u2014",
+      "figureCaption": "Fetched automatically \u2014 no image preview in v1.",
+      "verdict": "save only",
+      "verdictClass": "v-save",
+      "link": "https://doi.org/10.1016/j.phymed.2026.159036"
+    },
+    {
+      "ring": "auto",
+      "title": "When degradation safeguards synthesis: the translophagy hypothesis.",
+      "meta": "MED \u00b7 2026-12-14",
+      "match": 45,
+      "summary": "This paper proposes 'translophagy,' a hypothesis that autophagic degradation pathways can act to protect or regulate protein synthesis processes rather than simply clearing damaged components. It suggests a conceptual link between the cell's recycling machinery and the quality control of translation itself, implying a protective feedback loop. The abstract frames this as a theoretical model that may reshape how we think about the interplay between degradation and biosynthesis in cells.",
+      "why": "Since autophagy/mitophagy regulation is central to this PhD project, a hypothesis connecting <b>degradation pathways to local protein synthesis control</b> could offer new mechanistic angles for interpreting neuronal and interneuron-specific autophagic signaling.",
+      "figure": "\u2014",
+      "figureCaption": "Fetched automatically \u2014 no image preview in v1.",
+      "verdict": "inspect figures",
+      "verdictClass": "v-inspect",
+      "link": "https://doi.org/10.1080/27694127.2026.2775676"
+    }
+  ]
 }
